@@ -27,8 +27,6 @@ This extension reduces friction for students exploring open-source projects.
 4. Click **Load unpacked**
 5. Select the project folder
 
-## 📸 Demo
-![Demo Screenshot](demo.png)
 
 ## 🚧 Future Improvements
 - Direct GitHub org detection
@@ -38,3 +36,4 @@ This extension reduces friction for students exploring open-source projects.
 
 ## 📄 License
 MIT
+
