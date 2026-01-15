@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "GSoC Organization GitHub Finder",
+  "description": "Shows GitHub search links when hovering over GSoC organizations.",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": ["https://www.gsocorganizations.dev/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+ 
+}
